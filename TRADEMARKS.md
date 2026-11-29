@@ -2,7 +2,7 @@
 
 [Português (Brasil)](#política-de-marca-português-brasil)
 
-"Sonic Obsidian" and the Sonic Obsidian logo ("The Core", a diamond inside a diamond) are trademarks of Alexandre Tempel. A trademark application for the name and logo has been filed with INPI, Brazil's trademark office (process no. 946031975).
+"Sonic Obsidian" and the Sonic Obsidian logo ("The Core", a diamond inside a diamond) are trademarks of Alexandre Tempel.
 
 The source code is open source under the [MIT License](LICENSE). That license covers the code only. It does not grant any right to use the Sonic Obsidian name, logo or visual identity.
 
@@ -30,7 +30,7 @@ To ask for permission or report misuse, [open an issue](https://github.com/atemp
 
 # Política de marca (Português, Brasil)
 
-"Sonic Obsidian" e o logo do Sonic Obsidian ("The Core", um losango dentro de um losango) são marcas de Alexandre Tempel. O pedido de registro do nome e do logo foi depositado no INPI (processo nº 946031975).
+"Sonic Obsidian" e o logo do Sonic Obsidian ("The Core", um losango dentro de um losango) são marcas de Alexandre Tempel.
 
 O código-fonte é open source, sob a [licença MIT](LICENSE). Essa licença vale só para o código. Ela não dá nenhum direito de usar o nome, o logo ou a identidade visual do Sonic Obsidian.
 
