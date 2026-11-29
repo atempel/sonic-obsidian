@@ -49,3 +49,4 @@ store/.build/
 # Imagens geradas da ficha da Store (~50 MB): refeitas pelo script; ver store/README.md
 store/listing/**/*.png
 store/listing/*.jpg
+store/listing/preview.html

@@ -1,6 +1,6 @@
 # Microsoft Store — textos da ficha
 
-Rascunho para colar no Partner Center. Cada recurso foi conferido no código em 2026-11-23 (`src/`); o que está desabilitado ou marcado para uma fase futura na interface (Rack, microfone, SoundCloud, arquivo de áudio, iniciar com o Windows, escolher dispositivo, remapear atalhos, vários monitores) ficou de fora.
+Textos para colar no Partner Center (fonte única dos textos da ficha; os outros campos do envio estão em `docs/distribuicao/microsoft-store-listagem.md`). Cada recurso foi conferido no código em 2026-11-23 (`src/`); o que está desabilitado ou marcado para uma fase futura na interface (Rack, microfone, SoundCloud, arquivo de áudio, iniciar com o Windows, escolher dispositivo, remapear atalhos, vários monitores) ficou de fora.
 
 Imagens: `store/listing/en/` e `store/listing/pt-BR/` (3840×2160 e 1920×1080), logos em `store/listing/logos/`. Como refazer: `store/README.md`.
 
@@ -62,7 +62,7 @@ music visualizer · audio visualizer · MilkDrop · Butterchurn · visualizer pr
 
 ### Privacy policy URL
 
-https://github.com/atempel/sonic-obsidian#privacy (provisional: see "Review before submitting")
+https://atempel.github.io/sonic-obsidian/privacy/
 
 ---
 
@@ -122,4 +122,4 @@ visualizador de música · visualizador de áudio · MilkDrop · Butterchurn · 
 
 ### URL da política de privacidade
 
-https://github.com/atempel/sonic-obsidian#privacy (provisória: ver "Revisar antes de enviar")
+https://atempel.github.io/sonic-obsidian/privacy/

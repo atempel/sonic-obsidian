@@ -1,5 +1,7 @@
 # Microsoft Store — o que preencher no envio
 
+> **Textos da ficha:** a fonte da descrição, dos recursos, das legendas das capturas e das palavras-chave é [`store/listing/LISTING.md`](../../store/listing/LISTING.md) (en e pt-BR), a redação enviada na 0.11.0. Este guia cobre os outros campos do envio e não repete esses textos.
+
 Respostas prontas para a submissão no Partner Center (primeira versão: 0.11.0, enviada para a certificação em 2026-11-27). Os textos e as imagens da ficha que foram de fato usados vieram do material `store/listing/` feito numa sessão à parte (descrição, recursos, legendas, palavras-chave); este arquivo cobre os demais campos. Complementa o [guia da Store](microsoft-store.md). As seções seguem a ordem da página **Submission** do Partner Center. Nas listagens, os limites de caracteres são da Microsoft; os textos abaixo já cabem neles.
 
 ## 1. Pricing and availability
@@ -60,73 +62,14 @@ Usar as capturas e as imagens de divulgação já criadas para a Store (feitas n
 ### Product name
 `Sonic Obsidian` (já reservado).
 
-### Description — English
-
-```
-Sonic Obsidian turns whatever your PC is playing — Spotify, YouTube, a game, a DAW — into live, music-reactive visuals. It brings back the experience of Winamp's MilkDrop: open it, play something, and the screen comes alive. No setup, no virtual cable, no microphone.
-
-It runs Butterchurn, a WebGL 2 implementation of MilkDrop 2, with 395 presets made by artists of the MilkDrop community. Every preset keeps its authors' names.
-
-• Zero setup: the app listens to the system audio output and starts reacting in about two seconds.
-• The Stage: frameless window or clean fullscreen; the controls hide on their own.
-• Quick search and Library: find any preset by name or author; favorites, recents and collections.
-• Transitions you choose, auto-rotation, and preset changes on the beat.
-• Expressiveness: decide how strongly the visual reacts, its character and memory; a 16-band frequency curve picks which frequencies drive it.
-• Normalize audio: quiet and loud tracks move the visuals alike, without changing what you hear.
-• Profiles: save combinations of settings and switch with Alt+1…9.
-• Preset Studio: edit parameters, waves, shapes, equations, shaders or the .milk code in a live preview; import and export .milk files.
-• Simple mode for a shorter interface, and every action on the keyboard (press ? to see them all).
-• English and Portuguese (Brazil).
-
-Privacy: the audio is analyzed on your PC and never recorded or sent anywhere. No account, no ads, no telemetry.
-
-Photosensitivity warning: the visuals include flashing lights and rapid patterns that can trigger seizures in people with photosensitive epilepsy. If you or anyone in your family has had seizures, talk to a doctor before using it.
-
-Sonic Obsidian is open source (MIT): https://github.com/atempel/sonic-obsidian
-```
-
-### Description — Português (Brasil)
-
-```
-O Sonic Obsidian transforma o que o seu PC está tocando — Spotify, YouTube, um jogo, uma DAW — em visuais ao vivo que reagem à música. Ele traz de volta a experiência do MilkDrop do Winamp: abra, toque alguma coisa e a tela ganha vida. Sem configurar nada, sem cabo virtual, sem microfone.
-
-Por dentro roda o Butterchurn, uma implementação em WebGL 2 do MilkDrop 2, com 395 presets feitos por artistas da comunidade MilkDrop. Todo preset mantém o nome dos seus autores.
-
-• Sem configuração: o app ouve a saída de áudio do sistema e começa a reagir em uns dois segundos.
-• O Palco: janela sem moldura ou tela cheia limpa; os controles se escondem sozinhos.
-• Busca rápida e Biblioteca: ache qualquer preset por nome ou autor; favoritos, recentes e coleções.
-• Transições à sua escolha, rotação automática e troca de preset no beat.
-• Expressividade: decida quanto o visual reage, o caráter e a memória; uma curva de 16 bandas escolhe quais frequências o movem.
-• Normalizar áudio: faixas baixas e altas movem o visual por igual, sem mudar o que você ouve.
-• Perfis: salve combinações de ajustes e troque com Alt+1…9.
-• Estúdio de presets: edite parâmetros, ondas, formas, equações, shaders ou o código .milk com prévia ao vivo; importe e exporte arquivos .milk.
-• Modo Simples para uma interface mais curta, e toda ação no teclado (aperte ? para ver todas).
-• Português (Brasil) e inglês.
-
-Privacidade: o áudio é analisado no seu PC e nunca é gravado nem enviado. Sem conta, sem anúncios, sem telemetria.
-
-Aviso de fotossensibilidade: os visuais têm luzes piscando e padrões rápidos que podem provocar crises em pessoas com epilepsia fotossensível. Se você ou alguém da sua família já teve convulsões, fale com um médico antes de usar.
-
-O Sonic Obsidian é código aberto (MIT): https://github.com/atempel/sonic-obsidian
-```
+### Description
+Colar de [`store/listing/LISTING.md`](../../store/listing/LISTING.md) (*Description* / *Descrição*).
 
 ### What's new in this version
 Primeira versão: deixar em branco. Nas próximas, usar o topo do `.github/release-notes.md` da versão.
 
-### Product features (até 20, 200 caracteres cada)
-
-| en | pt-BR |
-|---|---|
-| Reacts to any audio your PC plays, with zero setup | Reage a qualquer áudio que o PC toca, sem configurar nada |
-| 395 MilkDrop community presets, credited by name | 395 presets da comunidade MilkDrop, com o crédito dos autores |
-| Frameless window or clean fullscreen | Janela sem moldura ou tela cheia limpa |
-| Search presets by name or author; favorites and collections | Busca de presets por nome ou autor; favoritos e coleções |
-| Transitions, auto-rotation and changes on the beat | Transições, rotação automática e troca no beat |
-| Expressiveness and a 16-band frequency curve | Expressividade e curva de 16 bandas |
-| Profiles of settings on Alt+1…9 | Perfis de ajustes em Alt+1…9 |
-| Preset Studio with live preview; import and export .milk | Estúdio de presets com prévia ao vivo; importa e exporta .milk |
-| Keyboard-first, with Simple mode | Tudo pelo teclado, com Modo Simples |
-| No account, no ads, no telemetry | Sem conta, sem anúncios, sem telemetria |
+### Product features e legendas das capturas
+Colar de [`store/listing/LISTING.md`](../../store/listing/LISTING.md) (*Product features* e *Screenshot captions*, nos dois idiomas).
 
 ### Additional system requirements (opcional)
 - en: `A GPU with WebGL 2 support (DirectX 11). Audio playing on the PC.`
@@ -138,10 +81,9 @@ Primeira versão: deixar em branco. Nas próximas, usar o topo do `.github/relea
 |---|---|
 | Short title | `Sonic Obsidian` |
 | Sort title / Voice title | em branco |
-| Short description (en) | `A MilkDrop-style audio visualizer: whatever your PC plays turns into live, music-reactive visuals.` |
-| Short description (pt-BR) | `Um visualizador de áudio no estilo MilkDrop: o que o seu PC toca vira visual ao vivo, no ritmo da música.` |
-| Search terms (en, até 7) | `visualizer`, `music visualizer`, `MilkDrop`, `Winamp`, `audio visualizer`, `VJ`, `Butterchurn` |
-| Search terms (pt-BR, até 7) | `visualizador`, `visualizador de música`, `MilkDrop`, `Winamp`, `visualizador de áudio`, `VJ`, `Butterchurn` |
+| Short description (en) — diverge da *Short description* do `LISTING.md`; não se sabe qual foi enviada (#236) | `A MilkDrop-style audio visualizer: whatever your PC plays turns into live, music-reactive visuals.` |
+| Short description (pt-BR) — idem, *Descrição curta* | `Um visualizador de áudio no estilo MilkDrop: o que o seu PC toca vira visual ao vivo, no ritmo da música.` |
+| Search terms (até 7) | ver `store/listing/LISTING.md` (*Search terms* / *Palavras-chave*) |
 | Copyright and trademark info | `© 2026 Alexandre Tempel. Butterchurn © Jordan Berg (MIT). Presets by their credited authors.` |
 | Additional license terms | `MIT License — https://github.com/atempel/sonic-obsidian/blob/main/LICENSE` |
 | Developed by | `Alexandre Tempel` |

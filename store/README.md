@@ -11,9 +11,18 @@ Tudo aqui é refeito por script. O conteúdo de cada imagem é o app renderizand
 | `listing/en/`, `listing/pt-BR/` | As 6 imagens, `-3840x2160.png` e `-1920x1080.png` | não (~50 MB; refeitas pelo script, a versão enviada à Store fica com o usuário) |
 | `listing/logos/` | Box art 1:1 (1080 e 2160) e pôster 2:3 (720×1080 e 1440×2160) | não (idem) |
 | `listing/LISTING.md` | Descrição, recursos, legendas, palavras-chave, privacidade | sim |
-| `listing/preview.html` | Contato com todas as imagens lado a lado | sim |
+| `listing/preview.html` | Contato com todas as imagens lado a lado (gerado pelo `compose.cjs`) | não (aponta para as imagens, que não vão para o git) |
 
 ## Refazer
+
+Os scripts usam o Playwright, que **não está no `package.json`**. Instale sem salvar, como no CI dos testes headless (mesma versão, `docs/dependencias.md`):
+
+```bash
+npx -y playwright@1.63.0 install --with-deps chromium
+npm install --no-save --no-audit --no-fund playwright@1.63.0
+```
+
+O `npm install`/`npm ci` seguinte remove o pacote; é só repetir a segunda linha.
 
 ```bash
 npm run build
