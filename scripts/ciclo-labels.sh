@@ -21,4 +21,5 @@ prioridade|e11d21|Fura a fila do ciclo
 agent-decided|bfdadc|A rodada decidiu algo reversível sozinha — revisar no teste da release
 bug|d73a4a|Algo não funciona
 build-windows|1d76db|Roda o build Windows deste PR (artifact para testar)
+experiment|f9d0c4|Experimento numa branch exp/* que nunca é mergeada (fora dos milestones)
 EOF

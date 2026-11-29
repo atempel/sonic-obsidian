@@ -1,5 +1,5 @@
 # Performance: presets programados sobre uma faixa de áudio
-Status: Pending
+Status: Parked (depois dos experimentos — DECISIONS 2026-11-27)
 Fonte: conversa com o usuário, 2026-11-10 (sessão de encerramento do PR #65)
 Resumo: o usuário cria uma "performance": escolhe uma faixa de áudio e programa em que momentos cada preset entra (e talvez transições e expressividade), sincronizado com a música. Não é o uso principal, mas é útil. É a história que deve trazer o player de arquivo de áudio, adiado da Fase 3 (DECISIONS 2026-11-10).
 Destino provável: PRD (nova história, Fase 5 ou própria) → spec da fonte arquivo + spec da performance
@@ -11,4 +11,4 @@ Destino provável: PRD (nova história, Fase 5 ou própria) → spec da fonte ar
 - Perguntas que ficaram em aberto quando o player foi discutido: o que acontece no fim da faixa (voltar ao sistema ou pausar); vários arquivos (fila ou só o primeiro).
 
 ## Nota (2026-11-27)
-- Fica para **depois dos experimentos** (plano de experimentos, DECISIONS 2026-11-27). As rodadas não planejam este item até lá. 
+- Fica para **depois dos experimentos** (plano de experimentos, DECISIONS 2026-11-27). As rodadas não planejam este item até lá.
