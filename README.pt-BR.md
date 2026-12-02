@@ -45,7 +45,7 @@ Por baixo, roda o [Butterchurn](https://github.com/jberg/butterchurn), uma imple
 > [!NOTE]
 > **Status:** em desenvolvimento ativo. A fase 2 (a interface completa) está pronta e a fase 3 (fontes e presets) está em andamento; a versão atual é a **v0.8.0**, com o Estúdio de presets completo, e o app instalado se atualiza sozinho. O código está sob a licença MIT.
 >
-> **Download (Windows 10/11, x64):** [instalador](https://github.com/atempel/sonic-obsidian/releases/latest/download/SonicObsidian-Setup.exe) (por usuário, sem pedir admin) · [zip portátil](https://github.com/atempel/sonic-obsidian/releases/latest/download/SonicObsidian-win-x64.zip) · [todas as versões](https://github.com/atempel/sonic-obsidian/releases). O app não tem assinatura de código: se o SmartScreen avisar, clique em **Mais informações → Executar assim mesmo**.
+> **Download (Windows 10/11, x64):** [Microsoft Store](https://apps.microsoft.com/detail/9MV0B2P4T0G4) (recomendado: assinado pela Microsoft, atualizado pelo Windows) · [instalador](https://github.com/atempel/sonic-obsidian/releases/latest/download/SonicObsidian-Setup.exe) (por usuário, sem pedir admin) · [zip portátil](https://github.com/atempel/sonic-obsidian/releases/latest/download/SonicObsidian-win-x64.zip) · [todas as versões](https://github.com/atempel/sonic-obsidian/releases). O instalador e o zip não têm assinatura de código: se o SmartScreen avisar, clique em **Mais informações → Executar assim mesmo**.
 >
 > [Política de privacidade](PRIVACY.md#política-de-privacidade-português-brasil)
 

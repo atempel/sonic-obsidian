@@ -45,7 +45,7 @@ Under the hood it runs [Butterchurn](https://github.com/jberg/butterchurn), a We
 > [!NOTE]
 > **Status:** in active development. Phase 2 (the full interface) is done and Phase 3 (sources and presets) is under way; the current version is **v0.8.0**, with the full Preset Studio, and the installed app updates itself. The code is MIT-licensed.
 >
-> **Download (Windows 10/11, x64):** [installer](https://github.com/atempel/sonic-obsidian/releases/latest/download/SonicObsidian-Setup.exe) (per user, no admin rights) · [portable zip](https://github.com/atempel/sonic-obsidian/releases/latest/download/SonicObsidian-win-x64.zip) · [all releases](https://github.com/atempel/sonic-obsidian/releases). The app is not code-signed: if SmartScreen warns, click **More info → Run anyway**.
+> **Download (Windows 10/11, x64):** [Microsoft Store](https://apps.microsoft.com/detail/9MV0B2P4T0G4) (recommended: signed by Microsoft, updated by Windows) · [installer](https://github.com/atempel/sonic-obsidian/releases/latest/download/SonicObsidian-Setup.exe) (per user, no admin rights) · [portable zip](https://github.com/atempel/sonic-obsidian/releases/latest/download/SonicObsidian-win-x64.zip) · [all releases](https://github.com/atempel/sonic-obsidian/releases). The installer and the zip are not code-signed: if SmartScreen warns, click **More info → Run anyway**.
 >
 > [Privacy policy](PRIVACY.md)
 
