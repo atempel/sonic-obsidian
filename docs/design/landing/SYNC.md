@@ -4,10 +4,10 @@ Espelho **somente leitura** do canvas do Claude Design. Não edite à mão: mude
 
 | Campo | Valor |
 |---|---|
-| Canvas | https://claude.ai/artifact/77UgsmUowPneiFTfduxF2L |
-| Versão sincronizada | `1794848714-486d` |
-| Sincronizado em | 2026-11-16 |
-| Por | Claude (chat, projeto "Audio Visualizer") |
+| Canvas | Canvas da landing no Claude Design (privado, citado pelo nome) |
+| Versão sincronizada | `1796231137-8e9f` |
+| Sincronizado em | 2026-12-02 |
+| Por | Claude Code (issue #239) |
 
 ## Mapa de arquivos (canvas → repo)
 - `project/<prancheta>.dc.html`, `project/canvas.json` → `prototype/`
@@ -16,7 +16,7 @@ Espelho **somente leitura** do canvas do Claude Design. Não edite à mão: mude
 ## Manifesto (sha256, 12 primeiros caracteres)
 | Arquivo | sha256 |
 |---|---|
-| `prototype/canvas.json` | `da9e4cb73164` |
-| `prototype/Main.dc.html` | `cd00ff36c93e` |
-| `prototype/MainPT.dc.html` | `cf018e8ca300` |
+| `prototype/canvas.json` | `d2ee0afb7d74` |
+| `prototype/Main.dc.html` | `44fd6b383b9e` |
+| `prototype/MainPT.dc.html` | `6781e6570163` |
 | `prototype/SocialCard.dc.html` | `1d7ea1fd48af` |
