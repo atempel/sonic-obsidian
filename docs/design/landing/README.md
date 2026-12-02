@@ -24,4 +24,4 @@ Referência de desenho para a [spec 017](../../specs/017-landing-github-pages.md
 Quando o canvas mudar: copiar os `project/*.dc.html` e o `project/canvas.json` para `prototype/`, atualizar versão e manifesto no SYNC.md e citar a versão no PR. Se o site se afastar do desenho de propósito, registrar o porquê no PR.
 
 ## Ver também
-- Design System "Sonic Obsidian" (tokens, componentes, marca, voz): https://claude.ai/artifact/PsbByhFqsyarVehitA8rPZ · marca em [`docs/brand/`](../../brand/)
+- Design System "Sonic Obsidian" no Claude Design (tokens, componentes, marca, voz; privado, citado pelo nome) · marca em [`docs/brand/`](../../brand/)

@@ -4,7 +4,7 @@ Espelho **somente leitura** do canvas do Claude Design. Não edite à mão: mude
 
 | Campo | Valor |
 |---|---|
-| Canvas | https://claude.ai/artifact/77UgsmUowPneiFTfduxF2L |
+| Canvas | Canvas da landing no Claude Design (privado, citado pelo nome) |
 | Versão sincronizada | `1796231137-8e9f` |
 | Sincronizado em | 2026-12-02 |
 | Por | Claude Code (issue #239) |
