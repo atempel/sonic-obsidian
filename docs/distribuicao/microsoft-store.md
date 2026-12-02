@@ -118,6 +118,25 @@ O CLI autentica como um **aplicativo do Microsoft Entra ID** ligado à sua conta
 
 A chave do aplicativo expira (o Partner Center mostra a data). Quando expirar, crie outra e troque o secret `PARTNER_CENTER_CLIENT_SECRET`.
 
+## 5. Atualizações
+
+Cada versão nova do app chega à Store como uma **submissão nova** do mesmo produto.
+
+- **Versão do pacote.** Vem do `package.json`: `X.Y.Z` vira `X.Y.Z.0` no manifesto (o `scripts/check-msix.sh` confere). A Store só aceita um pacote com versão maior que a publicada, e o quarto número fica `0` (reservado para a Store). Por isso a Store recebe só versões que saíram como release.
+- **Nova submissão.** Pelo `store.yml` quando a release é publicada (seção 4), ou à mão no Partner Center (**Update** no lugar de "Start your submission", com o `.msix` do workflow `msix`). A submissão leva o pacote e a ficha juntos; mudar só os textos da ficha também é uma submissão.
+- **Certificação.** Toda submissão passa de novo pela certificação da Microsoft, que pode levar alguns dias úteis; o andamento aparece no Partner Center. Uma recusa traz o relatório com o motivo, e a correção vai numa submissão nova. Enquanto isso, a versão anterior continua na Store.
+- **Entrega aos usuários.** Depois de publicada, a Store atualiza o app sozinha nos PCs com atualização automática ligada (ou em Biblioteca › Obter atualizações). A versão da Store não usa o atualizador do GitHub (`process.windowsStore`, spec 044); o instalador e o zip continuam no GitHub Releases.
+
+## 6. Textos da ficha: sem nomes de terceiros
+
+Os textos da ficha (descrição, recursos, legendas, palavras-chave, textos das imagens e notas de versão) **não citam produtos, projetos, marcas ou autores de terceiros**. Os créditos ficam no app, no README e no `THIRD_PARTY_NOTICES.md`. Windows, Microsoft, GitHub e a licença MIT podem aparecer. Regra completa no `AGENTS.md`.
+
+- `scripts/check-store-listing.sh` tem a lista de nomes e falha se achar algum em `store/listing/LISTING.md`, `store/copy.json` ou `store/metadata.json` (os que existirem). Com arquivos como argumento, confere só esses.
+- `scripts/check-store-listing.test.sh` testa o script (texto limpo passa, texto com nome da lista falha).
+- O workflow `store-listing.yml` roda os dois quando `store/` muda (PR e push na `main`).
+- Arquivo com a marca `store-listing: desatualizado` é pulado: hoje o `LISTING.md` e o `copy.json` estão desatualizados em relação à ficha publicada e serão substituídos.
+- Nome novo de terceiro no app ou nos presets das capturas → acrescentar à lista do script.
+
 ## Referências
 - Requisitos do pacote: https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msix/app-package-requirements
 - CLI (msstore): https://learn.microsoft.com/en-us/windows/apps/publish/msstore-dev-cli/overview · comandos: https://learn.microsoft.com/en-us/windows/apps/publish/msstore-dev-cli/commands · GitHub Actions: https://learn.microsoft.com/en-us/windows/apps/publish/msstore-dev-cli/github-actions

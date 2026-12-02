@@ -50,6 +50,9 @@ O repositório é público e os agentes leem issues, comentários e PRs. Só o u
 ## Nada privado em lugar público
 O repositório é público. Arquivos, commits, issues, PRs e comentários não levam links de documentos privados (Claude Docs, Claude Design, Notion ou qualquer outro que só o mantenedor abre) nem detalhes do ambiente de quem trabalha (caminhos locais, nomes de usuário, configuração de máquina). Documento privado é citado pelo nome, sem link. Commits, PRs, issues e comentários feitos por agentes **não levam o link da sessão** em que foram escritos (nem trailer `Claude-Session:`); a linha `Co-Authored-By` continua. Ver DECISIONS 2026-11-29.
 
+## Ficha da Microsoft Store: sem nomes de terceiros
+Os textos da ficha da Microsoft Store (descrição, recursos, legendas, palavras-chave, textos das imagens e notas de versão) não citam produtos, projetos, marcas ou autores de terceiros. Os créditos ficam no app, no README e no `THIRD_PARTY_NOTICES.md`. Plataforma, hospedagem do código e licença (Windows, Microsoft, GitHub, MIT) podem aparecer. A lista de nomes fica em `scripts/check-store-listing.sh`, que o workflow `store-listing.yml` roda (com o teste `scripts/check-store-listing.test.sh`) quando `store/` muda; arquivo com a marca `store-listing: desatualizado` é pulado. Nome novo de terceiro que entrar no app ou nos presets da ficha → entra na lista. Guia: `docs/distribuicao/microsoft-store.md`.
+
 ## Limites — não fazer sem perguntar
 - Commitar direto em `main`.
 - Trocar de motor visual, de shell (Electron) ou adicionar framework grande de UI além do decidido — registrar em DECISIONS.md primeiro.

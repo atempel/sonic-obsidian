@@ -1,3 +1,6 @@
+<!-- store-listing: desatualizado -->
+> **Desatualizado.** Estes textos não acompanham a ficha publicada na Microsoft Store e serão substituídos pela ficha sincronizada (issue #238). Enquanto este aviso existir, o `scripts/check-store-listing.sh` não confere este arquivo. Não use como fonte para um envio.
+
 # Microsoft Store — textos da ficha
 
 Textos para colar no Partner Center (fonte única dos textos da ficha; os outros campos do envio estão em `docs/distribuicao/microsoft-store-listagem.md`). Cada recurso foi conferido no código em 2026-11-23 (`src/`); o que está desabilitado ou marcado para uma fase futura na interface (Rack, microfone, SoundCloud, arquivo de áudio, iniciar com o Windows, escolher dispositivo, remapear atalhos, vários monitores) ficou de fora.
