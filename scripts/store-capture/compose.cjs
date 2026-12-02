@@ -106,7 +106,7 @@ async function render(browser, html, file, w, h, scales) {
 async function shots(browser) {
   const cfg = JSON.parse(fs.readFileSync(path.join(STORE, 'compose.json'), 'utf8'))
   const copy = JSON.parse(fs.readFileSync(path.join(STORE, 'copy.json'), 'utf8'))
-  for (const lang of Object.keys(copy)) {
+  for (const lang of Object.keys(copy).filter((k) => k !== 'nota')) { // "nota": aviso, não é idioma
     const c = { ...cfg, ...(cfg.byLang?.[lang] || {}) }
     for (const [id, fn] of Object.entries(SLIDES)) {
       await render(browser, fn(c, copy[lang][id]), path.join(OUT, lang, `${id}.png`), 1920, 1080, [[2, '-3840x2160'], [1, '-1920x1080']])

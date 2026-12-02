@@ -1,0 +1,29 @@
+name: store-listing
+
+# Regra da ficha da Microsoft Store (AGENTS.md, issue #237): os textos da ficha em store/ não citam
+# produtos, projetos, marcas ou autores de terceiros. Roda o teste do script e o script quando store/ muda.
+# Sem secrets e só leitura.
+on:
+  pull_request:
+    paths: ['store/**', 'scripts/check-store-listing*.sh', '.github/workflows/store-listing.yml']
+  push:
+    branches: [main]
+    paths: ['store/**', 'scripts/check-store-listing*.sh', '.github/workflows/store-listing.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Teste do script
+        run: scripts/check-store-listing.test.sh
+      - name: Textos da ficha sem nomes de terceiros
+        run: scripts/check-store-listing.sh

@@ -1,4 +1,5 @@
 {
+  "nota": "store-listing: desatualizado. Estes textos das imagens estão desatualizados em relação à ficha publicada na Microsoft Store e serão substituídos (issue #238). Enquanto esta nota existir, o scripts/check-store-listing.sh não confere este arquivo.",
   "en": {
     "01-cover": { "title": "The music you play, turned into light.", "sub": "MilkDrop visualizer for Windows" },
     "02-reactivity": { "title": "Moves with every beat.", "sub": "The same preset, a few seconds apart.", "labels": ["Quiet part", "On the beat", "Full drop"] },

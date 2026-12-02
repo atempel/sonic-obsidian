@@ -1,6 +1,6 @@
 # Microsoft Store — o que preencher no envio
 
-> **Textos da ficha:** a fonte da descrição, dos recursos, das legendas das capturas e das palavras-chave é [`store/listing/LISTING.md`](../../store/listing/LISTING.md) (en e pt-BR), a redação enviada na 0.11.0. Este guia cobre os outros campos do envio e não repete esses textos.
+> **Textos da ficha:** a fonte da descrição, dos recursos, das legendas das capturas e das palavras-chave é [`store/listing/LISTING.md`](../../store/listing/LISTING.md) (en e pt-BR), a redação enviada na 0.11.0. Este guia cobre os outros campos do envio e não repete esses textos. Esses textos estão **desatualizados** em relação à ficha publicada e serão substituídos (aviso no topo do `LISTING.md`); regra dos textos: [guia da Store](microsoft-store.md#6-textos-da-ficha-sem-nomes-de-terceiros).
 
 Respostas prontas para a submissão no Partner Center (primeira versão: 0.11.0, enviada para a certificação em 2026-11-27). Os textos e as imagens da ficha que foram de fato usados vieram do material `store/listing/` feito numa sessão à parte (descrição, recursos, legendas, palavras-chave); este arquivo cobre os demais campos. Complementa o [guia da Store](microsoft-store.md). As seções seguem a ordem da página **Submission** do Partner Center. Nas listagens, os limites de caracteres são da Microsoft; os textos abaixo já cabem neles.
 
